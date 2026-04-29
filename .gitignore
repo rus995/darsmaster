@@ -1,0 +1,41 @@
+# Secrets and credentials
+.env
+.env.local
+credentials/*.json
+credentials/*.pem
+*.iam_token
+.iam_token
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Output and generated files
+output/
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Process control
+STOP
+nohup.out
+*.log
